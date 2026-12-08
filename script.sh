@@ -44,9 +44,28 @@ echo "--- ARP-tabell ---"
 ip neigh
 
 echo "--- Test av internetanslutning av egna stacken samt extern anslutning ---"
-ping -c 4 8.8.8.8
-ping -c 4 127.0.0.1
+DNS=$(grep -m1 "^nameserver" /etc/resolv.conf | awk '{print $2}')
+GW=$(ip route | awk '/default/ {print $3; exit}')
+echo ""
+echo ""
+echo "--- Test av interna Stacken ---"
+ping -c 2 127.0.0.1 
+echo ""
+echo ""
+
+
+echo "--- Ping gateway ($GW) ---"
+ping -c 2 "$GW"
+echo ""
+echo ""
+echo "--- Ping DNS-server ($DNS) ---"
+ping -c 2 "$DNS"
+echo ""
+echo ""
+echo "--- Test av namnuppslag ---"
+ping -c 2 google.com
 
 echo ""
 echo "Gustav H CS26"
 echo "===== KLART ===="
+

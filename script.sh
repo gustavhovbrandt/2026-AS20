@@ -1,6 +1,7 @@
-
-
 #!/bin/bash
+mkdir -p "$(dirname "$0")/resultat"
+LOGG="$(dirname "$0")/resultat/recon_$(date +%F_%H%M).txt"
+exec > >(tee "$LOGG") 2>&1
 # script.sh - Informationsinsamling i Linux (Övning 0)
 # Samlar info om användare, system, hårdvara och nätverk.
 

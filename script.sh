@@ -52,8 +52,6 @@ echo "--- Test av interna Stacken ---"
 ping -c 2 127.0.0.1 
 echo ""
 echo ""
-
-
 echo "--- Ping gateway ($GW) ---"
 ping -c 2 "$GW"
 echo ""
@@ -64,7 +62,6 @@ echo ""
 echo ""
 echo "--- Test av namnuppslag ---"
 ping -c 2 google.com
-
 echo ""
 echo "Gustav H CS26"
 echo "===== KLART ===="

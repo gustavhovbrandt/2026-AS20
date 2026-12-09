@@ -11,7 +11,7 @@ echo "========================================="
 
 echo ""
 echo "===== ANVÄNDARE ====="
-sudo hostnamectl
+hostnamectl
 echo ""
 echo ""
 echo ""

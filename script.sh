@@ -11,13 +11,18 @@ echo "========================================="
 
 echo ""
 echo "===== ANVÄNDARE ====="
-echo "Inloggad som: $USER"
-echo "Användare med skal:"
+sudo hostnamectl
+echo ""
+echo ""
+echo ""
+echo ""
+
+
 cat /etc/passwd | grep "sh$"
 id
 
 echo ""
-echo "===== PROGRAM/SYSTEM ====="
+echo "===== PRORAM/SYSTEM ====="
 uname -a
 cat /etc/os-release | grep "PRETTY_NAME"
 
@@ -50,7 +55,7 @@ GW=$(ip route | awk '/default/ {print $3; exit}')
 echo ""
 echo ""
 echo "--- Test av interna Stacken ---"
-ping -c 2 127.0.0.1 
+ping -c 2 127.0.0.1
 echo ""
 echo ""
 echo "--- Ping gateway ($GW) ---"

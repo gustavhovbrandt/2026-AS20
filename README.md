@@ -16,9 +16,7 @@ Ett Bash-skript som samlar information om en Linux-dator.
 
 ## Resultat
 Resultatet visas i terminalen och sparas i mappen resultat.
-Mappen skapas automatiskt.
+Mappen skapas automatiskt vid första körning
 
-## Skärmdump
-BILD
 
 Gustav H, CS26

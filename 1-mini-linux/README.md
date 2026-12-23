@@ -10,7 +10,7 @@ Ett Bash-skript som samlar information om en Linux-dator.
 
 ## Så kör du det
     git clone https://github.com/gustavhovbrandt/2026-AS20.git
-    cd 2026-AS20
+    cd 2026-AS20/1-mini-linux
     chmod +x script.sh
     ./script.sh
 

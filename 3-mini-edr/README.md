@@ -26,6 +26,7 @@ Kör inte testet på en jobb- eller skoldator, eftersom det kan utlösa larm.
 - **Upptäckt (1116):** 2026-12-23 14:58:36, av skydd i realtid
 - **Åtgärdat (1117):** 2026-12-23 14:59:16
 - **SHA-256:** 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+- - **Skärmdump:** [dump.png](dump.png)
 
 ## Felsökning
 

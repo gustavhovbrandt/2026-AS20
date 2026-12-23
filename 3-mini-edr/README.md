@@ -26,13 +26,13 @@ Kör inte testet på en jobb- eller skoldator, eftersom det kan utlösa larm.
 - **Upptäckt (1116):** 2026-12-23 14:58:36, av skydd i realtid
 - **Åtgärdat (1117):** 2026-12-23 14:59:16
 - **SHA-256:** 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
-- **Skärmdump:** 
 
 ## Felsökning
 
 Först låg filen kvar trots att Defenders realtidsskydd var på. En manuell
 skanning hittade den direkt. När jag tillfälligt stängde av Smart App Control
-reagerade realtidsskyddet efter ungefär 10 sekunder. Därför väntar skriptet
+blockerades filen redan vid första kontrollen, efter 3 sekunder, och Windows
+visade en varning efter ungefär 10 sekunder. För säkerhets skull väntar skriptet
 nu upp till 60 sekunder i stället för 5.
 
 ## AI-stöd

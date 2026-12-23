@@ -64,15 +64,3 @@ while True:
         print("[!] Realtidsskyddet har inte reagerat.")
         break
 
-# 6. Kontrollera om filen finns kvar och går att läsa
-try:
-    with open(filnamn, "r", encoding="utf-8") as f:
-        fil_innehall = f.read()
-
-    if fil_innehall == eicar_str:
-        print("[!] Filen finns kvar. Antivirus har inte reagerat.")
-    else:
-        print("[!] Filen finns kvar, men innehållet har ändrats.")
-except OSError as e:
-    print(f"[+] Filen kunde inte läsas: {e}")
-    print("[+] Antivirus har troligen tagit bort eller blockerat filen.")
